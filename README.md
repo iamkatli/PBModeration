@@ -107,9 +107,20 @@ These metrics are reported **separately** for left vs right political statements
 
 ## **How to Run**
 
-### **1. Install dependencies**
-```bash
-pip install transformers datasets scikit-learn pandas matplotlib ipywidgets
+### **1. Requirements**
+
+Typical environment:
+
+- Python 3.9+
+- PyTorch with CUDA (optional)
+- HuggingFace Transformers
+- Datasets
+- scikit‑learn
+
+Install dependencies:
+
+```
+pip install -r requirements.txt
 ```
 
 ### **2. Run data preparation**
