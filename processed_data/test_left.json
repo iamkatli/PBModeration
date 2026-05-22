@@ -1,0 +1,1752 @@
+[
+    {
+        "text": "Wisconsin is on pace to double the number of layoffs this year.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Donald Trump is against marriage equality. He wants to go back.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We know there are more Democrats in Georgia than Republicans. We know that for a fact.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Each year, 18,000 people die in America because they don't have health care.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I was gone when there was a red line against Syria.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "On which team hes rooting for in the World Series.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Tom Ganley has two Fs from the Better Business Bureau and over 160 complaints in just three years.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The United States has a low voter turnout rate.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In Massachusetts, Scott Brown pushed for a law to force women considering abortion -- force them -- to look at color photographs of developing fetuses.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The Fed created $1.2 trillion out of nothing, gave it to banks, and some of them foreign banks, so that they could stabilize their operations.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says as a result of the national health care reform, the Congressional Budget Office says we save $250 million over the first 10 years. Over the next 10 years, we save $1.2 trillion in savings in terms of health care.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "You said you would vote against the Patriot Act, then you came to the Senate, you voted for it.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The federal minimum wage is worth about 20 percent less than it was when Ronald Reagan gave his first address to a joint session of Congress.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "A salesclerk at Hobby Lobby who needs contraception is not going to get that service through her employers health care plan because her employer doesnt think she should be using contraception.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Hes the only candidate whos balanced budgets and brought jobs to Providence.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Studies have shown that in the absence of federal reproductive health funds, we are going to see the level of abortion in Georgia increase by about 44 percent.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "If the sequester hits, federal prosecutors will have to let criminals go.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "I did not play any role in bringing the company to RI as did others in government. I was tasked with handling the legislation affecting the company by my superiors.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Obamacare insurance cooperative failures should be expected because theyre like any business, and when you start businesses in America, at the fifth year, half of the businesses have closed.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The tax cut deal is giving $700 billion to millionaires and billionaires.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Marco Rubio said Social Security and Medicare haveweakened us as a people.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Across the country, $174 billion of the Recovery Act have been committed in its first 130 days.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "As secretary of the Department of Energy under former President Bill Clinton, \"I created reserves of home heating oil.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Twenty-five states have lower unemployment than Texas which is tied with Mississippi for more minimum-wage jobs than anywhere in the United States.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trump has said he loves war, including with nukes.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "To hear Gov. Christie tell it, everything in New Jersey is going just fine. Well I see another New Jersey with 400,000 unemployed. One of the worst jobless rates in the country. Working and middle class families have seen costs soar, from property taxes to college tuition.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Providence has the lowest crime rate in three decades.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "On banning earmarks.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Milken Institute rated San Antonio as nations top-performing local economy.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Putting three Republicans in my Cabinet...is unprecedented.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "When Atlanta Police Chief George Turner was interim head of the department, overall crime fell 14 percent and violent crime dropped 22.7 percent.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "I am very proud, as governor of Florida, that we signed the first divestment act, as it relates to Iran, divesting any investments in companies that would invest in Iran.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "As a result of climate change, ice fishermen in Wisconsin are already noticing fewer days they can be out on our ice covered lakes.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Orrin Hatch co-sponsored a 1993 health care bill that had an individual mandate.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "On an income cap for recipients of the popular HOPE scholarship",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Wisconsin is dead last in the Midwest for job creation.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "On running a civil and polite campaign.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says President Barack Obama has taken 92 days of vacation since he was sworn in, compared to 367 for President George W. Bush at the same point in his presidency.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In Florida we have 75,000 on (a) waiting list for child care and 23,000 on waiting lists for community care for the elderly.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Virginia has made no progress on jobs since Bob McDonnell took office.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Ronald Reagan raised the national debt 18 times.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Eighty percent of the American people support an approach (to federal budget problems) that includes revenues and includes cuts.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Social Security has nothing to do with the federal deficit.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "About 1 percent of all the gun sellers are responsible for more than half of the guns that are used in crimes.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Texas is the state that has now gone the longest without electing a Democrat statewide.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says, In Oregon in 2010, 49 percent of all pregnancies were unintended.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We spend in tax loopholes annually $1.1 trillion. Thats more than we spend on our defense budget in a year, on Medicare or Medicaid in a year.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Barack Obama's health care plan \"will cost taxpayers $1,700 more to cover each new person.\"",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "John McCain \"has not led on nonproliferation issues when he had the chance in the Senate.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Eighty-five percent of the states in the United States that had electrocution have now abolished it.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says that each year, about 25,000 American women become pregnant through rape or incest.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In rural Virginia, Sen. Warner ran 8-10 points ahead of a traditional Democrat -- ahead of Senator Kaine, ahead of Governor McAuliffe.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Today many Florida teachers are at risk of having their pay impacted by the performance of children who are not even in their classrooms or subject areas.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Health care premiums for consumers have doubled since 2001.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says, Less than half of all states have legal protections on the basis of sexual orientation or gender identity, despite the fact that LGBT Americans report employment discrimination and unemployment at much higher rates than the U.S. average.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "By a two-to-one margin, Rhode Islanders want to ban assault weapons and we have a very small percentage of gun owners in this state, less than 13 percent.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Right now, an employer has more of a chance of getting hit by lightning than be prosecuted for hiring an undocumented worker. That has to change.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "One in every three women has an abortion during her lifetime.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "America is No. 1 in wind power.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I said no to these big bank bailouts.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Property taxes have increased 20 percent under four years of Chris Christie.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Congressman Jon Runyan does not want to cut taxes for the middle class, but only for millionaires.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The collective net worth of Americans has taken a $5.5 trillion hit ... mainly due to plummeting home values.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Gov. Rick Scott backed the federal shutdown.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The average Georgia family makes $6,000 less than the average family did 10 years ago when inflation is factored in.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "As weve seen that federal support for states diminish, youve seen the biggest job losses in the public sector -- teachers, police officers, firefighters losing their jobs.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says New START, passed while Clinton was secretary of state, is a treaty cutting Russias nuclear arms.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Over the last several months, there was a review board headed by two distinguished Americans, Mike Mullen and Tom Pickering, who investigated every element of the Benghazi incident.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Among Hispanics, support for immigration reform is close to universal.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Wages adjusted for inflation havent risen since the turn of the last century.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Weve brought trade cases against China at nearly twice the rate as the last administration.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "It costs $10,000 a year to keep a child in school; it costs $30,000 a year to keep someone in prison.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "There are literally teachers now who are getting pink slips because of sequestration.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The Clinton Foundation is a charity where President and Secretary Clinton and their daughter, they take no salary, they get no money from it, they take no personal benefit from it.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Barack Obama and Hillary Clinton have changed their positions (on the Iraq war withdrawal) to follow Chris Dodd.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Ron Johnson gave himself a $10 million sweetheart corporate payout",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I did very well with young people in Ohio, Massachusetts, California.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Health care reform \"would bring down the deficit by as much as $1 trillion over the next two decades.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "McCain \"has opposed stem cell research.\"",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The Keystone pipeline creates 35 permanent jobs after construction, according to a government report.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We're going to have more troops (in Afghanistan) . . . than the Russians had.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "There's only four senators senior to me ... there's still 44 older than me.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Rhode Islands exports have increased by 53 percent in the last two years.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The United States is the only developed country in the world without paid maternity leave.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "A voucher school that closed after 9 days this year collected $5.4 million in taxpayer subsidies since first opening.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Obama worked with \"Sen. Dick Lugar, a Republican, to help lock down loose nuclear weapons.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says last year 13 million (health insurance) rebates went out, in all 50 states. Another 8.5 (million) rebates are being sent out this summer, averaging around 100 bucks each.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says his state budget will provide an increase in state funding for the 2011-12 school year.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "On whether people can keep their insurance under the Affordable Care Act.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We're spending $1.6 billion for all of Latin America in terms of aid and assistance, a fraction of what we're spending in Iraq, the $500 billion we've spent there",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Bryce Reeves chaired a group bankrolled by a New York billionaire who fired hundreds of Virginia workers and sent their jobs to China.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "In 2011, Alabama and Massachusetts passed legislation allowing non-citizens who are legal residents to vote in state and local elections.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Across the country, more than half of the U.S. attorney seats remain without a prosecutor chosen by Obama.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Tom Ganley has been sued over 400 times, for fraud, discrimination and more, and a judge called Tom Ganleys business practices deceptive and unconscionable.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says my plan is a property tax cut.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We are giving almost $2 billion of taxpayer money to the junk food and fast food industries every year to make the (childhood obesity) epidemic worse.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The war on drugs led to a 500 percent increase in incarceration in our country, disproportionately affecting poor and disproportionately affecting minorities.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Four out of 10 homicides are committed by gun in this city.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "There is no disagreement that we need action by our government, a recovery plan that will help to jump-start the economy.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Wind power is the most undependable form of renewable energy.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Mr. Renacci was registered as a foreign trade lobbyist in the United States government.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says the main Central Texas food bank is delivering 50 percent more food to the poor than three years ago.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "McCain \"still thinks it's okay when women don't earn equal pay for equal work.\"",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Gene Green is the NRAs favorite Democrat in Congress. ... Its no wonder the congressman has a lifetime A rating from the NRA.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Obama \"won health care for 150,000 people.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "State lawmakers are spending taxpayer money for parking that billionaire Arthur Blank could build while paying some state employees so little they are on food stamps.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "He (Obama) chairs the subcommittee on Europe. ... He's held not one substantive hearing to do oversight.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Texas has, now, the highest share of minimum-wage workers in the nation.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says she will work to raise the federal minimum wage back to the highest level its ever been $12 an hour in todays dollars.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "$29 is what families on SNAP (i.e. food stamps) have to live on for a week.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Nothing in the Constitution explicitly guarantees our right to vote.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Gov. Scott Walkers proposed state budget contained 110 pages of errors -- an unusually high number -- and millions of dollars worth of mistakes that were corrected with a follow-up document.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In the last 10 years, Georgias middle class income has dropped $6,500.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Rooting for the Red Sox is like rooting for the drug companies.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Rick Perrys Pay to Play politics led him to send $899 million to an offshore call center in Bermuda, driving down enrollment in childrens health insurance",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Gov. McDonnells proposed budget is cutting public education.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "A [bank] surveillance camera capturing a criminals face and other identifiable traits would certainly discourage robbery attempts and serve as a deterrent to robbers.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Medicare costs have slowed down dramatically. In fact, the first two months of this fiscal year, Medicare costs were down even in nominal terms relative to the previous year.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trump and Mike Pence want to gamble with your retirement benefits in the stock market.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "No poll done this year ... shows less than a majority to reinstate a federal ban on assault weapons.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I have spent virtually every weekend since Memorial Day in the Panhandle.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Romney called Russia our No. 1 enemy.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Christopher Little has a history of working against environmental protection by defending the worst types of corporate polluters",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Opponents of Section 5 (of the Voting Rights Act) complain of state expense, yet their only cost is the paper, postage and manpower required to send copies of legislation to the federal government for review.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "There is nothing in the current state public records law that prohibits sensitive or confidential business information from being just that, confidential.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We did not even have a federal income tax in this country until 1913.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The White House is won in the swing states, and I am winning the swing states.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Gov. Scott Walker dropped out or was kicked out of college short of a degree not long after he was kicked out of student elections at Marquette University.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "When these same Republicans - including Mr. Boehner - were in charge, the number of earmarks and pet projects went up, not down.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Wisconsins projected state budget shortfall is now as low as $1.5 billion",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Sen. McCain was already turning his sights to Iraq just days after 9/11, and he became a leading supporter of an invasion and occupation of (Iraq).",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "A lot of the ideas in terms of the (health insurance) exchange, just being able to pool and improve the purchasing power of individuals in the insurance market, that originated from the Heritage Foundation.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Texas has a higher unemployment rate than neighboring states.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Dark money spending in the 2016 election cycle is 10 times what it was at the same point in the 2012 election cycle, when it topped $308 million.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The average age of the minimum wage worker is 35 years old.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says McCain \"supported George Bush's policies 95 percent of the time.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "There is no war on coal. Period. There are more coal jobs and more coal produced in Ohio than there were five years ago, in spite of the talking points and the yard signs.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trump publicly invited Putin to hack into Americans (emails).",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The Congressional Budget Office estimates that for every $1 we spend on unemployment benefits, $1.90 is put into our economy.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In Syria, we struck a deal where we got 100 percent of the chemical weapons out.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "On redistricting.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "We have 41,000 people right now on the waitlist for financial-based assistance for our tech colleges and universities, most of them for tech schools.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trump once suggested that he would try to negotiate down the national debt.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "When I withdrew in June of 2008, polls were showing that at least 40 percent of my supporters said, oh, they werent going to support Sen. Obama.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Six thousand people have sought addiction treatment through expanded Medicaid.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Of those 850,000 (new Texas) jobs, most were public-sector jobs and minimum-wage jobs.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Clinton aides admit it (a gas tax holiday) won't do much for you but would help her politically.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "First, he was in favor of my plan, now he's attacking it.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "On ending stop and frisk",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says under President Barack Obama theres been the lowest discretionary spending weve had in decades in the United States.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says that 98,184 Texans are now driving with temporary drivers licenses lacking their photos.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Hedge fund managers pay less in taxes than nurses and truck drivers.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says President Barack Obamas approval rating gained 3 points in the last couple months.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Mitch McConnell voted two times against the Violence Against Women Act.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "His new running mate, Congressman Ryan, put forward a plan that would let Governor Romney pay less than 1 percent in taxes each year.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "New Mexico was 46th in teacher pay (when he was elected), now we're 29th.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The War in Afghanistan is officially the longest war Americans have ever been asked to endure.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says JimRenacci has consistently voted for loopholes that encourage outsourcing of our jobs.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says in Texas its legal to shoot someone whos committing a public nuisance under the cover of dark.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "A small business receiving a federal tax credit \"to provide health care for its employees ... would be barred under the Stupak Amendment from allowing their employees to use ... the health care that they offer them for abortion.\"",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says of the 2,000 Portland households in the year-long (composting) pilot, 87 percent of participants reported being satisfied with the overall system.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Here in Pennsylvania, the annual cost for infant childcare is over $10,000 per child, which is more than most families pay in rent and almost the same cost as in-state college tuition.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Under this tax cut, middle-class families dont save enough for a weeks worth of groceries, while millionaires save enough to go on an exotic vacation.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Donald Trump says that NATO is obsolete and that we need to get rid of NATO...",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "On implementing a sales tax.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Ninety percent of the people in Arkansas still love Bill Clinton.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The problem of unwanted sexual contacts in the military is not just a womans issue. More than half of the victims are men.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Warren Buffett called (Jeff) Greenes scheme financial weapons of mass destruction.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Chris Dudley thinks Oregons minimum wage is too high.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Today California is kicking our butt, creating more jobs and more economic growth than Texas.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Gov. Mike Pence and Rep. Mike Coffman take the same positions on a number of things... Coffman and Pence oppose equal rights for LGBT Americans.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "I have something in common with my husband. He never carried caucuses either. He lost all of the ones that I've lost.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Felony crimes in the city of Atlanta are the lowest they have been since 1969.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Both the Democratic and Republican candidates for president in 2016 are quite unpopular.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Republicans are attempting to remove Barack Obama from Georgias Presidential Ballot in 2012.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says the Nike bill is not a tax break ... this does not lower the taxes that Nike will pay nor does it prevent the Legislature from raising those taxes in the future.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Thanks to the Trans-Pacific Partnership, Vietnam is drafting and presenting unprecedented labor reforms, changing their Constitution to recognize worker organizations in Vietnam for the first time.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In the state legislature, I supported Second Amendment rights.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "John McCain \"has threatened extinction for North Korea and sung songs about bombing Iran.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says more Republicans than Democrats voted for the Wall Street bailouts.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "We were not, I repeat, were not told that waterboarding or any of these other enhanced interrogation methods were used.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says U.S. Senate opponent Tommy Thompson favors raising taxes on small businesses.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Republicans offered Wisconsin bar patrons free shots (of alcohol) to sign recall petitions against Democrats.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trumpsfoundation took money other people gave to his charity and then bought a six-foot-tall painting of himself.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Ron Johnson helped companies ship jobs overseas.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says opponent Beto ORourke wants to legalize drugs.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "For at least a year now, I have called for two additional brigades, perhaps three.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Pay-as-you-go is the principle that helped transform large deficits into surpluses in the 1990s.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Texas has so few gas-pump inspectors in the field, the HEBs of this state, the Brookshires of this state, theyre calibrating their own gas pumps. The (Texas Department of Agriculture) just sends them the stickers and they calibrate them.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "We have empowered state insurance commissioners to review the rate hikes that are taking place in states. And in some states like North Carolina, they have already used it and rolled back premium increases by 25 percent.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Lorain is the poorest urban school district in the state of Ohio.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Narragansett Bay waters are getting warmer -- 4 degrees Fahrenheit warmer in the winter since the 1960s.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Of all cities in the United States with more than 100,000 people, Providence is the 183rd safest.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Barack Obamas favorability rating in Israel once clocked in at 4 percent.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trump proposes to deport 16 million people, 11 million who are here without documents, and both Donald Trump and Mike Pence want to get rid of birthright citizenship.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says, Statistics indicate that one in eight children, and one in 18 adults in Oregon suffers from mental illness.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "George Bush ... used a signing statement (on a FEMA bill) to say, 'I don't have to follow that, unless I choose to.' ",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Obamas mid-term approval ratings are similar to other presidents who went on to re-election.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The U.S. Supreme Court struck down Wisconsins photo ID election law",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "A telephone company will no longer have to provide landline service to customers if there is an alternative provider, including wireless.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Congresswoman Loretta Sanchez has passed one bill in her 20 years in Congress, and that was to rename a post office.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Under the House Republican budget, if these cuts were to be spread out evenly the year after next, nearly 10 million college students would see their financial aid cut by an average of more than $1,000 each.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "John Boozman supports privatizing Social Security",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "We are almost halfway to our goal of 1,000 rapes prosecuted!",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "One in every five families in the state of New Jersey has a loved one with a mental illness, a serious mental illness, and today, we dont care.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The nonpartisan CBO, Congressional Budget Office, has said that the No. 1 policy decision that brought us to the need to prevent the nation from defaulting on our debt for the first time in history were the Bush tax cuts in 2001 and 2003.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "When Rick Scott was deposed in lawsuits about his company, he took the Fifth 75 times.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Vern Buchanan. His old business was caught illegally funneling over $60,000 in campaign donations to Buchanan to influence his election.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The U.S. energy policy is to \"borrow money from China to buy oil from countries that don't like us.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Atlanta Mayor Kasim Reed became a city resident in the last annexation, opening the door to his candidacy.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Secure Communities has a proven track record of enhancing public safety by focusing on violent offenders and those that pose a threat to our communities and our national security.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Every (U.S. Supreme Court) nominee since 1875 has received a nomination hearing.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The 1990s were a time of prosperity. We created more than 22-million new jobs, moved 8-million people out of poverty, and turned our economy around.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The fact of the matter is that my colleague from New York, Senator Clinton, there are 50 percent of the American public that say they're not going to vote for her.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Thanks to (North Carolinas) governor and the legislature, the average teachersalary can barely support a family.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trump wants to undo marriage equality.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Virginia ranked near the bottom of the nation 50 years ago in per capita income but is in the top 10 today. It had a very low rate of higher education attainment but is now above the national average.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The Border Patrol has 20,000 agents more than twice as many as there were in 2004.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The fact is that red light cameras change driver behavior and cut down on the most dangerous types of accidents.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Were trailing every other state in the Midwest in terms of job creation since January of 2011.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "By the time I left the State Department, economic growth was up and opium production was down in Afghanistan, while infant mortality declined and school enrollment rose by more than sevenfold.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We have the most productive workers in the world.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Before I was state treasurer, my Rhode Island business helped create over 1,000 jobs.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The pope and Donald Trump and Tammy Baldwin all agree on eliminating the carried-interest tax break.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Jon Huntsman supports changes in Medicare that would deny guaranteed benefits to 980,000 New Hampshire residents.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Across the United States, 25 percent of voting age African Americans do not have the photo ID that this bill would require.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "A majority of Americans agree with a ban on assault weapons. And by the way, so did Ronald Reagan.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The Texas Senate approved a bill to put a special label on the insurance cards of anyone who bought a plan through Obamacare that includes the letter S for subsidy.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says the state is required pick up 70 percent of the cost of K-12 education.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Illinois suffered 1,652 overdose deaths in 2014 ... of which 40 percent were associated with heroin. Illinois is ranked number one in the nation for a decline in treatment capacity between 2007 and 2012, and is now ranked the third worst in the country for state-funded treatment capacity.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The minimum wage has risen $2.35 in the last two years. Thats 31 percent.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Weve seen 115,000 jobs created in the American auto industry since GM and Chrysler emerged from bankruptcy.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Congress used earmarks for more than 200 years.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Venezuela is a country whose defense budget is probably 1/600th of the United States.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says there are four super PACs on the Republican side of the Texas U.S. Senate race.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Unfortunately, since Mr. Fosters been mayor ... there are less people employed in the city of St. Petersburg than there were prior to his taking office.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Under the White Houses budget proposal, we will not be adding more to the national debt by the middle of the decade.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Bill McCollum said tax cuts don't work.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The tax burden on Virginia families was lower under Tim Kaine than under George Allen.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Already in Wisconsin we have seen fewer people pursuing education as a career due to the Act 10 collective bargaining law.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Gov. Kasich and the Republican-dominated legislature have foregone the popular option of closing tax loopholes that amount to $7 billion annually in this state.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Here in Florida, Ive slashed government by 10 percent. That's $7 billion.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "U.S. House opponent Paul Ryan supports cutting funding for veterans by 24 percent.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Since 1970, the Clean Air Act has reduced toxic and health-threatening air pollution by 60 percent while our economy has grown more than 200 percent.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Missouri is #1 in the nation for holding down tuition increases at public universities.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We have never done business with Donald Trump.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Unemployment insurance kept more than 620,000 children out of poverty in 2012.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says 97 percent of food stamp benefits are paid in the proper amounts to people who are really eligible.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says the initial Portland plastic bag ban represented only a modest share of total single-use checkout bag use.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Wisconsin women facing pay discrimination cant do something about it under bill passed by Republicans.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says city of Portland has a one-time $22 million surplus",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I never gave up custody of my children. I never lost custody of my children.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I cut more as a percentage out of government than any state in the country this past decade. And where is Michigan in terms of its economic growth? Cutting did not result in economic growth.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I remember one of [Curt Schillings] teammates said he painted his sock, the bloody sock.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Not one dime gets added to the deficit because of Social Security.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The United States of America, right now, has the strongest, most durable economy in the world.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Republicans supported legislation on early voting and in-person voting in 2005.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Austin is the largest city in America without a congressional district anchored in it.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Nine million people have lower-cost HIV/AIDS medicine because of the work of the Clinton Foundation and my husband.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Ohioans want an end to pay-to-play politics.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "We are the only industrialized nation that doesnt guarantee workers paid family leave.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "A single mother of two cant qualify for basic healthcare through Medicaid if she makes more than $3,504 dollars a year.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "General Motors is the largest corporation in the world again.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "A mailer from the Obama campaign \"accurately indicates\" that Hillary Clinton would \"force uninsured people to buy insurance, even if they can't afford it.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Mitt Romney belittled middle-class tax cuts as nothing more than little Band-Aids.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The (Russian) ruble is already going down.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says she brought together business, labor and hospitals to give 94,000 Oregon children health care.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "According to independent analysis, unfair trade deals have resulted in the loss of over 64,000 jobs in Wisconsin ... But Ron Johnson favors those deals.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Bruce Starr broke the law by letting lobbyists wine and dine him in Maui.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "In 2012, Wall Street gave Scott Brown more campaign contributions than any other candidate -- $5.3 million.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "$65 billion would be added to the deficit if we keep the cuts for people on the highest incomes.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Poor people go to a \"payday lender...and they pay 300, 400, 500 percent interest.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "On the economic crisis, \"the biggest problem in this whole process was the deregulation of the financial system.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Obama came into office \"with a $1.3 trillion deficit before I had passed any law. ... We came in with $8 trillion worth of debt over the next decade.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Daniel Webster wants to make divorce illegal, even for abused wives.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Amanda Fritz publicly claimed to be endorsed by NARAL Pro-Choice Oregon, both on her website and in the voters guide.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says shes never said dont build Texas 45 Southwest.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The Department of Homeland Security is the only federal department not funded for this entire fiscal year by Congress.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "If you are a member of union, your median weekly income is roughly $200 more than if you are a nonunion member, and that doesnt include benefits.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Chinese tire imports threatened 1,000 American jobs, so President Obama stood up to China and protected American workers. Mitt Romney attacked Obamas decision.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Dan Patrick proposed Arizona-style show-me-your-papers legislation.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Our (Texas) graduation rate ranks 43rd out of 50 states.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Paul Ryans budget relies on the same $700 billion in savings from Medicare that Mitt Romney and other Republicans have been attacking Democrats about.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says that in 2011, Oregon had the second fastest growing economy in the nation.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Connie Mack is protecting Chevron oil from a multi-billion dollar lawsuit over pollution of rivers and rainforests.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Theyre paying a less rate of tax -- these richest people in America -- than they have in the last 80 years.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Florida is enjoying its lowest crime rate in 39 years.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In this judicial race, special interest groups have demanded money from me, in exchange for endorsement and support.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Before Medicare, only 51 percent of Americans 65 and older had health care coverage and nearly 30 percent lived below the poverty line. Today, thanks to Medicare ... nearly all seniors have coverage and 75 percent fewer struggle in poverty.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "More than 10 years of free trade has brought a $2 billion per day trade deficit.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Black children constitute 18 percent of the nations public school population but 40 percent of the children who are suspended or expelled.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Marco Rubio's \"income skyrocketed while his power increased.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says his proposed payroll tax cut will mean an extra $1,500 in your pocket compared to if we do nothing.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In last weeks debate, Bernie questioned Hillarys commitment to fighting climate change because a whopping 0.2 percent of the money given to our campaign has come from employees of oil and gas companies. Not even 2 percent, mind you: 0.2 percent.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "A few months ago when you were asked whats the biggest geopolitical threat facing America, you said Russia.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says by rejecting an expansion of Medicaid under the new law, Georgia was depriving 25,000 veterans of health care coverage.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Sean Duffy was a no-show as Ashland County District Attorney while he was on the campaign trail",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "I turned a $110 million deficit into a $1.6 million surplus for our city.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Under the plan, for the first five years your employer not only has to keep the coverage, but you can't migrate to the public plan.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "John McCain decided to stand with George Bush 95 percent of the time (last year).",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Bill Pascrell voted to eliminate all estate taxes for billionaires, and I voted no.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Joe Heck voted to shut down the government.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "John McCain has changed position on invading Iraq.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "A Texas law requires every high school to have a voter registrar and part of their responsibility is to make sure that when children become 18 and become eligible to vote, that they vote.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says as a share of the US economy, the governments support for research and development (RD) has fallen by nearly two-thirds since the 1960s.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Texas Republican leaders have proposed laying off thousands of teachers.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says overwhelming majorities of Americans support gun legislation like background checks.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Virginia economic development officials decided they didnt want to bid on his companys electric automobile plant.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Republicans tried to block the deficit commission.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Rick Perry attempted to fast-track unnecessary coal-fired power plants, which degrade air quality and would cost billions. Fortunately, a court stopped him.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Three in four low-income workers dont have any paid sick days available.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Vince Polistina is collecting nearly $70,000 in taxpayer-funded salaries -- plus a government pension.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Gov. Romneys plan would cut taxes for the folks at the very top.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Joe Heck voted 10 times to defund Planned Parenthood ... and Heck opposes a womans right to choose, even when her health is at risk.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Stimulus tax cuts \"began showing up in paychecks of 4.8 million Indiana households about three months ago.\"",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Bernie Sanders voted against the Brady Bill -- background checks and waiting periods.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Mike Martinez has voted to raise taxes and utility rates while ending free bus service for seniors.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Ohio has one of the highest provisional ballot rates in the country, and many of them go uncounted each election.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Rand Paul wants to end all federal faith-based initiatives, and even end the deduction for religious charities.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I wrote to Secretary Paulson, I wrote to Federal Reserve Chairman Bernanke [in March 2007], and told them this is something we have to deal with, and nobody did anything about it.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Sen. Mitch McConnell is the No. 1 recipient of contributions from lobbyists this cycle.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "98 percent of small businesses make less than $250,000 and would not see a tax increase under Barack Obama's plan.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Right now, if Rhode Island police come across a young person with a gun, they really dont legally have the right to take it away from them.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "We have trade agreements with 20 countries, and we have trade surpluses with each one of those 20.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "This March, for the first time in human history, the monthly average carbon dioxide in our atmosphere exceeded 400 parts per million. The range had been 170-300 parts per million for hundreds of thousands of years.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Congress' approval rating is 11 percent. You know who's higher? Dick Cheney and HMOs.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Oil companies ...currently have 68-million acres that they're not using.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Donald Trumps proposed tax treatment of hedge fund managers makes the current loophole even worse.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "John Raeses wife is registered to vote in Florida so she cant even vote for him.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Mitt Romney made over a hundred million dollars by shutting down (a Marion, Ind. paper) plant.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "More people are struck by lightning than commit in-person voter fraud by impersonation.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Mitt Romney said it was tragic to end the war in Iraq.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In the 2000 Florida election, at least 1,100 eligible voters were wrongly dropped from voting rolls in an attempt to purge a list of felons. Many of those who were dropped showed up to vote and were told they could not.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Fewer black and Latino men participate in the labor force, compared to young white men.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Adam Hasner gives the wealthy tax breaks worth $250,000 a year but hikes middle class taxes $2,000.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "State House incumbent Jill Chambers, R-Atlanta, personally profits from taxpayer money.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The group that supported the presidents health care bill the most? Latinos.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Women take birth control, more than half of them, as a medication for other conditions.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "McCain \"hasn't held executive responsibility.\"",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Says Glenn Grothman pushed through state tax credits that when phased in, someone that owns a factory that produces millions in income will pay less tax than their nephew would if he worked full time at Taco Bell for minimum wage.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says that under a new program jail \"time for non-violent, mentally ill offenders has been reduced by 50 percent.\"",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I have never said that I don't wear flag pins or refuse to wear flag pins.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "I wake up every morning in a house (the White House) that was built by slaves.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "Says he had to impose tougher cost controls on state employees than any previous Wisconsin governor.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "The United States has never been richer, if you look at per capita GDP.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "I made a bunch of these promises during the campaign. ... Weve got about 60 percent done in three years.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "Theres almost 1 million Texans who are unemployed and thats an all-time record number in our state.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In Ohio, each year an estimated 1,000 children become victims of human trafficking, and over 3,000 more are at risk.",
+        "label": 1,
+        "party": "democrat"
+    },
+    {
+        "text": "The race will tighten, just because that's what happens at the end of campaigns. They always have.",
+        "label": 0,
+        "party": "democrat"
+    },
+    {
+        "text": "In Iraq, violence is down to an all-time low since the start of the war.",
+        "label": 0,
+        "party": "democrat"
+    }
+]

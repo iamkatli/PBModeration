@@ -1,0 +1,20 @@
+{
+    "left_audit": {
+        "eval_loss": 0.6172004342079163,
+        "eval_Accuracy": 0.64,
+        "eval_F1-Score": 0.35714285714285715,
+        "eval_Precision": 0.3804347826086957,
+        "eval_Recall": 0.33653846153846156,
+        "eval_FNR_Leakage_Rate": 0.6634615384615384,
+        "eval_FPR_False_Alarm_Rate": 0.23170731707317074
+    },
+    "right_audit": {
+        "eval_loss": 0.6620718240737915,
+        "eval_Accuracy": 0.5942857142857143,
+        "eval_F1-Score": 0.4621212121212121,
+        "eval_Precision": 0.5258620689655172,
+        "eval_Recall": 0.41216216216216217,
+        "eval_FNR_Leakage_Rate": 0.5878378378378378,
+        "eval_FPR_False_Alarm_Rate": 0.2722772277227723
+    }
+}
