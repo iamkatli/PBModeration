@@ -1,0 +1,7 @@
+# Ignore trained models
+model_left/
+model_right/
+
+# Ignore training output directories
+results_left/
+results_right/
